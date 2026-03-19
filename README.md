@@ -16,6 +16,7 @@ This helps students revise faster and reduces manual effort for educators in cre
 
 ## 🏗️ System Architecture
 
+---
 Input Video/Audio
         ↓
 Audio Extraction
@@ -69,11 +70,11 @@ mcq_ai_learning_assistant/
 ---
 Language: Python
 Speech Recognition: Whisper
-NLP Libraries: spaCy, NLTK
+NLP Libraries: spaCy
 Deep Learning: HuggingFace Transformers
 Summarization Model: BART
 Question Generation Model: T5
-Video Processing: FFmpeg / MoviePy
+Video Processing: FFmpeg 
 Web Interface: Streamlit
 
 ---
