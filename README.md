@@ -17,24 +17,21 @@ This helps students revise faster and reduces manual effort for educators in cre
 ## 🏗️ System Architecture
 
 ---
-Input Video/Audio
-        ↓
+Video
+ ↓
 Audio Extraction
-        ↓
-Speech-to-Text (Whisper)
-        ↓
-Transcript
-        ↓
- ┌───────────────┬────────────────┐
- │               │                │
-Summary Model    Key Sentence     │
-(BART/T5)        Extraction       │
- │               │                │
-Lecture Summary  MCQ Generation   │
- └───────────────┴────────────────┘
-        ↓
-Final Output (Summary + MCQs)
-
+ ↓
+Speech-to-Text
+ ↓
+Text Preprocessing
+ ↓
+Summary Generation
+ ↓
+Key Sentence Extraction   
+ ↓
+MCQ Generation
+ ↓
+Distractor Generation     
 ---
 
 ## 🗂️ Project Structure
