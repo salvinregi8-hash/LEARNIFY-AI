@@ -1,0 +1,9 @@
+streamlit==1.55.0
+nltk==3.9.3
+openai-whisper==20250625
+transformers==4.41.2
+torch==2.10.0
+sentencepiece==0.2.1
+
+# External system dependency required by src/audio_extractor.py:
+# Install FFmpeg separately and ensure `ffmpeg` is available on PATH.
